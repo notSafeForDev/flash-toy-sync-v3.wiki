@@ -4,14 +4,14 @@ Two versions are being developed in parallel, the Actionscript 3.0 (AS3) version
 
 In order to keep feature parity and avoid rewriting the entire application twice, a simple [Node.js](https://nodejs.org/) based transpiler have been made, along with a core library which provides near identical functionality in both AS2 and AS3.
 
-If you're on windows, you can run the transpile.bat found in the root of the project.
+To use the transpiler, you will need to have Node installed. If you're on windows, you can run the transpile.bat found in the root of the project.
 You can also run the node script directly by opening command prompt/terminal, navigating to the root and run:
 ```sh
 node transpile
 ```
 
 When it comes to writing and debugging the code and compiling the project, [FlashDevelop](https://www.flashdevelop.org/) is recommended as it was made specifically for flash development.
-For VSCode there is the [Actionscript & MXML](https://github.com/BowlerHatLLC/vscode-as3mxml) extension. (I haven't used it as I wasn't able to get it to work.)
+For VSCode there is the [Actionscript & MXML](https://github.com/BowlerHatLLC/vscode-as3mxml) extension. However, I didn't get around to using it, so I don't know how well it works.
 
 &nbsp;
 
