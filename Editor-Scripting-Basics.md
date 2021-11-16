@@ -1,1 +1,0 @@
-[Here](https://imgur.com/a/lkGZJ4z) you can view a basic guide for scripting.
