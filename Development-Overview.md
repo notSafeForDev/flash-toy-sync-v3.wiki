@@ -1,5 +1,3 @@
-## Development Overview
-
 Two versions are being developed in parallel, the Actionscript 3.0 (AS3) version, and the Actionscript 2.0 (AS2). Actionscript is the programming language that is used for creating flash games, and either version can only run flash games written in the corresponding language. 
 
 In order to keep feature parity and avoid rewriting the entire application twice, a simple [Node.js](https://nodejs.org/) based transpiler have been made, along with a core library which provides near identical functionality in both AS2 and AS3.
