@@ -16,4 +16,4 @@ So in order to download an animation:
 
 One thing to keep in mind is that not all animations can be played as is, as some of them rely on other swf files that are loaded at a later point. In that case, it's best to look for a site where you can download a zip of the animation.
 
-Animations like that are referred to as standalone animations in flash-toy-sync. You can read more about standalone animations here.
+Animations like that are referred to as standalone animations in flash-toy-sync. You can read more about standalone animations [here](https://github.com/notSafeForDev/flash-toy-sync-v3/wiki/Standalone-Animations).
