@@ -1,4 +1,4 @@
-For the lack of a better term, Standalone animations, are animations which rely on other swf files to function, which means that they can't be loaded in flash-toy-sync through the animations folder. Instead you need to copy flash-toy-sync-as2/3.exe and paste it into the same folder as the animation.
+For the lack of a better term, standalone animations, are animations which rely on other swf files to function, which means that they can't be loaded in flash-toy-sync through the animations folder. Instead you need to copy flash-toy-sync-as2/3.exe and paste it into the same folder as the animation.
 
 The folder also need to include a file with the name: flash-toy-sync-standalone.json. Which should include the following text: 
 
