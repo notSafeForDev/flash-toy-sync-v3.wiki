@@ -1,4 +1,4 @@
-The editor uses something called SharedObjects to store script save data. They are files that gets created and updated each time you save the animation.
+The editor uses something called SharedObjects to store script save data. They are files that gets created and updated each time you save the animation in the editor.
 
 They can be found in the following folder:
 
