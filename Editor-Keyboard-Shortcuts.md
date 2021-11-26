@@ -14,10 +14,12 @@
 
 **Shift + R** - Record the current frame and the following frames in a scene
 
+**Numpad 0-9** - Move the recorded stimulation point between the recorded base and tip point
+
 **E + Click** - Single select for children in the hierarchy and scenes
 
 **Shift + Click** - Multi select for children in the hierarchy and scenes
 
-**P** - Prepare script for theHandy, for the active scene with scripted positions
+**P** - Prepare script for the toy, for the active scene with scripted positions
 
 **Control/Command + S** - Save
