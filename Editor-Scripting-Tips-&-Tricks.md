@@ -18,4 +18,4 @@ It can also speed up the process by focusing on the extreme positions first, suc
 
 If you get a scene that doesn't loop, where you're unable to select the correct child in the hierarchy panel at the start of the scene, there's still a way to get the first frames of that scene. First, keep the scene selected. Then, without selecting another scene or a child in the hierarchy panel, play through the animation normally until you're back at the start of the scene that you're trying to fix. 
 
-If done correctly, it should automatically reselect the last selected child, which will cause it to create a new scene at the start. Now you should be left with two scenes that you can merge.
+If done correctly, it should automatically reselect the last selected child, which will cause it to create a new scene at the start. Now you should be left with two scenes that you can merge. Depending on how the animation is made, it may also end up creating a bunch more scenes that you can go ahead and delete.
