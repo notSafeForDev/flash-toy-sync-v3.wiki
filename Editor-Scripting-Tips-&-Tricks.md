@@ -4,13 +4,13 @@ This is mostly for AS2 animations, as they tent to have less valid elements to a
 
 You just need at least one element that moves along with the action, which could really be any body part. So you can attach the stim marker to the element that moves, and then without attaching either the base or tip trackers to anything, place those trackers next to the stim marker in such a way that the penetration depth matches the action.
 
-It can also speed up the process by focusing on the extreme positions first, such as when it's pushed all the way in, and pulled all the way out. Then once you have all the extreme positions recorded, you can go back through and add positions in-between to make the markers better follow the action.
-
 ---
 
 ### Scenes with no elements to attach trackers to
 
 For scenes where you have multiple identical thrusts in a row, it can speed up the process by recording only the frames where the characters are in the starting pose first. As you shouldn't have to adjust the position of the trackers. Then you just do the same for the other identical poses.
+
+It can also speed up the process by focusing on the extreme positions first, such as when it's pushed all the way in, and pulled all the way out. Then once you have all the extreme positions recorded, you can go back through and add positions in-between to make the markers better follow the action.
 
 ---
 
