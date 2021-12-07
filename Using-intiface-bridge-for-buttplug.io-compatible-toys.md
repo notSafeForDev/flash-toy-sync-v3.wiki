@@ -11,15 +11,17 @@ To use it:
 
 2. If your toy features a bluetooth mode, put it into that. If not, consult the user manual for your toy, on how to connect it to a device
 
-3. In Intiface Desktop, open the devices tab and click the button: Start server and scan for devices
+3. Depending on the toy, you might need to connect the toy to your PC in the bluetooth settings
 
-4. After your toy shows up in the panel, you should click: disconnect server, this is important as only one client can be connected to the intiface server
+4. In Intiface Desktop, open the Devices tab and click the button: 'Start server and scan for devices'
 
-5. Run intiface-bridge.exe, which is provided in the latest release of flash-toy-sync
+5. After your toy shows up in the panel, click: 'disconnect from server', this is important as only one client can be connected to the intiface server. If done correctly, you should see that your device is connected in the Server Status tab
 
-6. If you get the Windows Security Alert, click: Allow access
+6. Run intiface-bridge.exe, which is provided in the latest release of flash-toy-sync
 
-7. In flash-toy-sync, change Toy Connection Type to: Intiface Desktop
+7. If you get the Windows Security Alert, click: Allow access
+
+8. In flash-toy-sync, change Toy Connection Type to: Intiface Desktop
 
 
 If everything was done correctly, you should see: "Connected to intiface server" in intiface-bridge.
